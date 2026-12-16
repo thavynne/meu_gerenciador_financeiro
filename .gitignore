@@ -1,0 +1,15 @@
+# https://dart.dev/tools/private-files
+# Created by `dart pub`
+.dart_tool/
+# Arquivos e pastas gerados
+.dart_tool/
+.packages
+build/
+
+# Configurações locais de editores
+.vscode/
+.idea/
+
+# Arquivos do Windows
+Thumbs.db
+Desktop.ini
